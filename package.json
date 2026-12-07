@@ -1,0 +1,17 @@
+{
+  "name": "ois-visual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "iOS simulator wrapped with Capacitor",
+  "scripts": {
+    "sync": "cap sync ios",
+    "ios:add": "cap add ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
